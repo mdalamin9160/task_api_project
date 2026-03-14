@@ -1,0 +1,9 @@
+com\deloitte\taskapi\dto\ApiResponse.class
+com\deloitte\taskapi\dto\TaskRequest.class
+com\deloitte\taskapi\service\TaskService.class
+com\deloitte\taskapi\model\Task.class
+com\deloitte\taskapi\controller\TaskController.class
+com\deloitte\taskapi\repository\TaskRepository.class
+com\deloitte\taskapi\exception\GlobalExceptionHandler.class
+com\deloitte\taskapi\TaskApiApplication.class
+com\deloitte\taskapi\exception\TaskNotFoundException.class

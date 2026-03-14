@@ -1,0 +1,9 @@
+C:\Users\itsal\Downloads\deloitte_task_api_project\src\main\java\com\deloitte\taskapi\controller\TaskController.java
+C:\Users\itsal\Downloads\deloitte_task_api_project\src\main\java\com\deloitte\taskapi\dto\ApiResponse.java
+C:\Users\itsal\Downloads\deloitte_task_api_project\src\main\java\com\deloitte\taskapi\dto\TaskRequest.java
+C:\Users\itsal\Downloads\deloitte_task_api_project\src\main\java\com\deloitte\taskapi\exception\GlobalExceptionHandler.java
+C:\Users\itsal\Downloads\deloitte_task_api_project\src\main\java\com\deloitte\taskapi\exception\TaskNotFoundException.java
+C:\Users\itsal\Downloads\deloitte_task_api_project\src\main\java\com\deloitte\taskapi\model\Task.java
+C:\Users\itsal\Downloads\deloitte_task_api_project\src\main\java\com\deloitte\taskapi\repository\TaskRepository.java
+C:\Users\itsal\Downloads\deloitte_task_api_project\src\main\java\com\deloitte\taskapi\service\TaskService.java
+C:\Users\itsal\Downloads\deloitte_task_api_project\src\main\java\com\deloitte\taskapi\TaskApiApplication.java
